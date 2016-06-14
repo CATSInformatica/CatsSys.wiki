@@ -18,4 +18,6 @@ Com um amplo acesso a informações é possível ter uma melhor gerência e orga
 
 # O que ele possui?
 
-O CatsSys é um sistema completo, capaz de satisfazer as diversas áreas de funcionamento do projeto, disponibilizando as informações de forma organizada e integrada. Através dele é possível cadastrar e acessar um banco de questões que serão usadas na geração de simulados; criação de carteirinhas; acessar as informações e funções exercidas pelos voluntários e realização de processos seletivos. 
+O CatsSys é um sistema completo, capaz de satisfazer as diversas áreas de funcionamento do projeto, disponibilizando as informações de forma organizada e integrada. Através dele é possível cadastrar e acessar um banco de questões que serão utilizadas  na geração de simulados. O sistema também possibilita a criação de carteirinhas para os estudantes, o acesso as informações e funções exercidas pelos voluntários, pesquisas de livros no acervo disponível da biblioteca, geração de lista de presença, analise de frequência e informa o dados e gera gráficos sobre a parte financeira.
+
+# Como usar?
