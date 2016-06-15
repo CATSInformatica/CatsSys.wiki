@@ -14,11 +14,95 @@ Com o objetivo de facilitar a gestão de atividades desses cursos pré-vestibula
 
 O CatsSys é um sistema de código aberto que começou a ser desenvolvido em 2015 e ainda está sob processo de aprimoramento e de inclusão de novas ferramentas. A ideia central é que o software seja utilizado não apenas pelo CATS, mas sim, por qualquer outro curso pré-vestibular que tenha interesse. 
 
-Com um amplo acesso a informações é possível ter uma melhor gerência e organização do projeto, tendo em vista a velocidade com que esses dados podem ser acessados. O CatsSys possibilita a automatização de atividades que até então eram manuais, tais como geração de listas de presença, de simulados, cadastro de novos alunos e voluntários, análise de frequência e a realização de processos seletivos. 
+Com um amplo acesso a informações é possível ter uma melhor gerência e organização do projeto, tendo em vista a velocidade com que esses dados podem ser acessados. O CatsSys possibilita a automatização de atividades que até então eram manuais, tais como geração de listas de presença, de simulados, cadastro de novos alunos e voluntários e análise de frequência.
+
 
 # O que ele possui?
 
-O CatsSys é um sistema completo, capaz de satisfazer as diversas áreas de funcionamento do projeto, disponibilizando as informações de forma organizada e integrada. Através dele é possível cadastrar e acessar um banco de questões que serão utilizadas  na geração de simulados. O sistema também possibilita a criação de carteirinhas para os estudantes, o acesso as informações e funções exercidas pelos voluntários, pesquisas de livros no acervo disponível da biblioteca, geração de lista de presença, analise de frequência, além de informar os dados e gerar gráficos sobre a parte financeira do projeto.
+O CatsSys é um sistema capaz de satisfazer as diversas áreas de funcionamento do projeto, disponibilizando as informações de forma organizada e integrada. Através dele é possível cadastrar e acessar um banco de questões que serão utilizadas na geração de simulados. O sistema também possibilita a criação de carteirinhas para os estudantes, o acesso as informações e funções exercidas pelos voluntários, pesquisas de livros no acervo disponível da biblioteca, geração de lista de presença, analise de frequência, informa dados e gera gráficos sobre a parte financeira do projeto, possibilita a criação de turmas e da acesso a elas e permite a criação de cargos/departamentos onde se atraibui funções aos cargos e os cargos a pessoas. 
 
 # Como usar?
+- USER: 
+1. Show users:
+2. Create a user:
+
+- ROLE:
+1. Show roles:
+2. Create a role:
+3. Add role to a user:
+4. Remove user roles:
+5. Users x roles: 
+
+- RESOURCE NAME:
+1. Show resources
+2. Create a resource 
+
+- PRIVILEGE:
+1. Show privileges:
+2. Create a privilege:
+
+- RECRUITMENT
+1. Show recruitments
+2. Create a recruitment
+3. CSV Viewer
+
+- INSCRIÇÕES
+1. Show student registratios
+2. Show volunteer registrations
+3. Formulário de inscrição:
+4. Student pre-ínterview 
+
+- DOCUMENTS
+1. Show background configs 
+2. Create a background config 
+3. Generate Student Card Id's
+4. Generate Student Board
+5. Student answers sheets
+
+- CLASS
+1. Show classes
+2. Create a class
+3. Enroll
+
+- WARNING
+1. Show warnings
+2. Create a warning
+3. Given warnings
+4. Give a warning
+
+- ATTENDANCE
+1. Upload list
+2. Generate lists (Alunos)
+3. Generate lists v2 (Voluntarios)
+4. Add allowance
+5. Edit allowance
+6. Analyze
+
+- FINANCIAL MANAGEMENT
+1. Exp. and rev. analysis
+2. Open month balance
+3. Close month balance
+4. Show month balances
+5. Add exp. and rev.
+6. Show exp. and rev.
+7. Create exp. and rev.
+8. Show exp. and rev. types
+
+
+
+
+
+
+
+
+
+
+Criação de PROCESSOS SELETIVOS:
+Geração de CARTEIRINHAS:
+Atriução de PRIVILÉGIOS:
+Criação de TURMAS:
+
+
+
+
 
