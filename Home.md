@@ -140,7 +140,7 @@ _**SUBJECT**_
 
 2. Create Subject
 
-_**ADMINISTRATIVE STRUCTURE**_
+[_**ADMINISTRATIVE STRUCTURE**_](https://github.com/CATSInformatica/CatsSys/wiki/Administrative-Structure)
 
 1. Show departments
 
