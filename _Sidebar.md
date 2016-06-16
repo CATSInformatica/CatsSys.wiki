@@ -1,12 +1,12 @@
 #### **Sobre o projeto**
 * [[Introdução]]
-* [[O que é o CatsSys?]]
+* [[O que e o CatsSys]]
 * [[O que ele possui?]]
 
 #### **Como usar?**
 * [[USER]]
 * [[ROLE]]
-* [[RESOURCE NAME]]
+* [[RESOURCENAME]]
 * [[PRIVILEGE]]
 * [[RECRUITMENT]]
 * [[INSCRIÇÕES]]
