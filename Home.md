@@ -40,7 +40,7 @@ _**ROLE**_
 
 5. Users x roles:
 
-_**RESOURCE NAME**_
+[_**RESOURCE NAME**_](https://github.com/CATSInformatica/CatsSys/wiki/Resource)
 
 1. Show resources
 
