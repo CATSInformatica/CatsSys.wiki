@@ -11,6 +11,5 @@ https://raw.githubusercontent.com/CATSInformatica/CatsSys/master/data/dev-helper
 4. Digitar uma senha (A senha não é exibida na tela por segurança).
 5. Criar um mysql com admin: boot / senha: boot.
 6. Digitar o link do repositório do GITHUB.
-7.
 
 
