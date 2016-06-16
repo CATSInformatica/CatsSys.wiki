@@ -21,6 +21,120 @@ Com um amplo acesso a informações é possível ter uma melhor gerência e orga
 
 O CatsSys é um sistema capaz de satisfazer as diversas áreas de funcionamento do projeto, disponibilizando as informações de forma organizada e integrada. Através dele é possível cadastrar e acessar um banco de questões que serão utilizadas na geração de simulados. O sistema também possibilita a criação de carteirinhas para os estudantes, o acesso as informações e funções exercidas pelos voluntários, pesquisas de livros no acervo disponível da biblioteca, geração de lista de presença, analise de frequência, informa dados e gera gráficos sobre a parte financeira do projeto, possibilita a criação de turmas e da acesso a elas e permite a criação de cargos/departamentos onde se atraibui funções aos cargos e os cargos à pessoas. 
 
+# Como usar?
+_**USER**_
+
+1. Show user: 
+
+2. Create user:
+
+_**ROLE**_
+
+1. Show roles:
+
+2. Create a role:
+
+3. Add role to a user:
+
+4. Remove user roles:
+
+5. Users x roles:
+
+_**RESOURCE NAME**_
+
+1. Show resources
+
+2. Create a resource 
+
+_**PRIVILEGE**_
+
+1. Show privileges:
+
+2. Create a privilege:
+
+**_RECRUITMENT_**
+
+1. Show recruitments
+
+2. Create a recruitment
+
+3. CSV Viewer
+
+_**INSCRIÇÕES**_
+
+1. Show student registratios
+
+2. Show volunteer registrations
+
+3. Formulário de inscrição
+
+4. Student pre-interview 
+
+_**DOCUMENTS**_
+
+1. Show background configs
+
+2. Create a background config
+
+3. Generate Student Card Id's
+
+4. Generate Student Board
+
+5. Student answers sheets
+
+_**CLASS**_
+
+1. Show classes
+
+2. Create a class
+
+3. Enroll
+
+_**WARNING**_
+
+1. Show warnings
+
+2. Create a warning
+
+3. Given warnings
+
+4. Give a warning
+
+_**ATTENDANCE**_
+
+1. Upload list
+
+2. Generate lists (Alunos)
+
+3. Generate lists v2 (Voluntarios)
+
+4. Add allowance
+
+5. Edit allowance
+
+6. Analyze
+
+_**FINANCIAL MANAGEMENT**_
+
+1. Exp. and rev. analysis
+
+2. Open month balance
+
+3. Close month balance
+
+4. Show month balances
+
+5. Add exp. and rev.
+
+6. Show exp. and rev.
+
+7. Create exp. and rev.
+
+8. Show exp. and rev. types
+
+
+
+
 
 
 
