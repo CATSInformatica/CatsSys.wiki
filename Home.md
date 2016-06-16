@@ -35,7 +35,7 @@ O CatsSys é um sistema capaz de satisfazer as diversas áreas de funcionamento 
 4. Remove user roles
 5. Users x roles
 
-[_**RESOURCE NAME**_](https://github.com/CATSInformatica/CatsSys/wiki/Resource)
+[_**RESOURCE**_](https://github.com/CATSInformatica/CatsSys/wiki/Resource)
 
 1. Show resources
 2. Create a resource 
