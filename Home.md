@@ -25,141 +25,99 @@ O CatsSys é um sistema capaz de satisfazer as diversas áreas de funcionamento 
 [_**USER**_ ](https://github.com/CATSInformatica/CatsSys/wiki/User)
 
 1. Show user 
-
 2. Create user
 
 [_**ROLE**_](https://github.com/CATSInformatica/CatsSys/wiki/Role)
 
-1. Show roles:
-
-2. Create a role:
-
-3. Add role to a user:
-
-4. Remove user roles:
-
-5. Users x roles:
+1. Show roles
+2. Create a role
+3. Add role to a user
+4. Remove user roles
+5. Users x roles
 
 [_**RESOURCE NAME**_](https://github.com/CATSInformatica/CatsSys/wiki/Resource)
 
 1. Show resources
-
 2. Create a resource 
 
 [_**PRIVILEGE**_](https://github.com/CATSInformatica/CatsSys/wiki/Privilege)
 
 1. Show privileges:
-
 2. Create a privilege:
 
 [**_RECRUITMENT_**](https://github.com/CATSInformatica/CatsSys/wiki/Recruitment)
 
 1. Show recruitments
-
 2. Create a recruitment
-
 3. CSV Viewer
 
 [_**INSCRIÇÕES**_](https://github.com/CATSInformatica/CatsSys/wiki/Inscri%C3%A7%C3%B5es)
 
 1. Show student registratios
-
 2. Show volunteer registrations
-
 3. Formulário de inscrição
-
 4. Student pre-interview 
 
 [_**DOCUMENTS**_](https://github.com/CATSInformatica/CatsSys/wiki/Documents)
 
 1. Show background configs
-
 2. Create a background config
-
 3. Generate Student Card Id's
-
 4. Generate Student Board
-
 5. Student answers sheets
 
 [_**CLASS**_](https://github.com/CATSInformatica/CatsSys/wiki/Class)
 
 1. Show classes
-
 2. Create a class
-
 3. Enroll
 
 [_**WARNING**_](https://github.com/CATSInformatica/CatsSys/wiki/Warning)
 
 1. Show warnings
-
 2. Create a warning
-
 3. Given warnings
-
 4. Give a warning
 
 [_**ATTENDANCE**_](https://github.com/CATSInformatica/CatsSys/wiki/Attendance)
 
 1. Upload list
-
 2. Generate lists (Alunos)
-
 3. Generate lists v2 (Voluntarios)
-
 4. Add allowance
-
 5. Edit allowance
-
 6. Analyze
 
 [_**FINANCIAL MANAGEMENT**_](https://github.com/CATSInformatica/CatsSys/wiki/Financial-Management)
 
 1. Exp. and rev. analysis
-
 2. Open month balance
-
 3. Close month balance
-
 4. Show month balances
-
 5. Add exp. and rev.
-
 6. Show exp. and rev.
-
 7. Create exp. and rev.
-
 8. Show exp. and rev. types
-
 9. Monthly payment 
 
 [_**SUBJECT**_](https://github.com/CATSInformatica/CatsSys/wiki/Subject)
 
 1. Show Subjects
-
 2. Create Subject
 
 [_**ADMINISTRATIVE STRUCTURE**_](https://github.com/CATSInformatica/CatsSys/wiki/Administrative-Structure)
 
 1. Show departments
-
 2. Add a Department
-
 3. Show jobs
-
 4. Create a job
-
 5. Office manager
 
 [_**EXAM**_](https://github.com/CATSInformatica/CatsSys/wiki/Exam)
 
 1. Create Exam
-
 2. Show Questions
-
 3. Add Question
-
 4. Exam result preview
 
 
