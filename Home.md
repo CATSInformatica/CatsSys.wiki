@@ -100,7 +100,7 @@ _**WARNING**_
 
 4. Give a warning
 
-_**ATTENDANCE**_
+[_**ATTENDANCE**_](https://github.com/CATSInformatica/CatsSys/wiki/Attendance)
 
 1. Upload list
 
