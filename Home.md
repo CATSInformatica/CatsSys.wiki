@@ -90,7 +90,7 @@ O CatsSys é um sistema capaz de satisfazer as diversas áreas de funcionamento 
 
 3. Enroll
 
-_**WARNING**_
+[_**WARNING**_](https://github.com/CATSInformatica/CatsSys/wiki/Warning)
 
 1. Show warnings
 
