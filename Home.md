@@ -28,7 +28,7 @@ O CatsSys é um sistema capaz de satisfazer as diversas áreas de funcionamento 
 
 2. Create user
 
-_**ROLE**_
+[_**ROLE**_](https://github.com/CATSInformatica/CatsSys/wiki/Role)
 
 1. Show roles:
 
