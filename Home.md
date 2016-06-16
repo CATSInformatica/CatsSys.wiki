@@ -132,6 +132,38 @@ _**FINANCIAL MANAGEMENT**_
 
 8. Show exp. and rev. types
 
+9. Monthly payment 
+
+_**SUBJECT**_
+
+1. Show Subjects
+
+2. Create Subject
+
+_**ADMINISTRATIVE STRUCTURE**_
+
+1. Show departments
+
+2. Add a Department
+
+3. Show jobs
+
+4. Create a job
+
+5. Office manager
+
+_**EXAM**_
+
+1. Create Exam
+
+2. Show Questions
+
+3. Add Question
+
+4. Exam result preview
+
+
+
 
 
 
