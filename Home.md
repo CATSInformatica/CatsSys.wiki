@@ -134,7 +134,7 @@ _**WARNING**_
 
 9. Monthly payment 
 
-_**SUBJECT**_
+[_**SUBJECT**_](https://github.com/CATSInformatica/CatsSys/wiki/Subject)
 
 1. Show Subjects
 
