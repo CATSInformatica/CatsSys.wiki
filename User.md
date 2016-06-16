@@ -1,2 +1,6 @@
-Para criar um novo usuário:
-![](imagens/user.png)
+# Show users
+ > Mostra todos os usuários criados.
+
+
+# Create a user
+ > Cria novos usuários.
