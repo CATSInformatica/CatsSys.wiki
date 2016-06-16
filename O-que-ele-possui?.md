@@ -1,0 +1,3 @@
+# O que ele possui?
+
+O CatsSys é um sistema capaz de satisfazer as diversas áreas de funcionamento do projeto, disponibilizando as informações de forma organizada e integrada. Através dele é possível cadastrar e acessar um banco de questões que serão utilizadas na geração de simulados. O sistema também possibilita a criação de carteirinhas para os estudantes, o acesso as informações e funções exercidas pelos voluntários, pesquisas de livros no acervo disponível da biblioteca, geração de lista de presença, analise de frequência, informa dados e gera gráficos sobre a parte financeira do projeto, possibilita a criação de turmas e da acesso a elas e permite a criação de cargos/departamentos onde se atraibui funções aos cargos e os cargos à pessoas. 
