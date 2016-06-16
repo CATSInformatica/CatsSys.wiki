@@ -70,7 +70,7 @@ _**INSCRIÇÕES**_
 
 4. Student pre-interview 
 
-_**DOCUMENTS**_
+[_**DOCUMENTS**_](https://github.com/CATSInformatica/CatsSys/wiki/Documents)
 
 1. Show background configs
 
