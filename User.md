@@ -1,6 +1,6 @@
-# Show users
+###  Show users
  > Mostra todos os usuários criados.
 
 
-# Create a user
+### Create a user
  > Cria novos usuários.
