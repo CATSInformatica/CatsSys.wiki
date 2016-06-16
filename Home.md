@@ -60,7 +60,7 @@ _**PRIVILEGE**_
 
 3. CSV Viewer
 
-_**INSCRIÇÕES**_
+[_**INSCRIÇÕES**_](https://github.com/CATSInformatica/CatsSys/wiki/Inscri%C3%A7%C3%B5es)
 
 1. Show student registratios
 
