@@ -82,7 +82,7 @@ _**DOCUMENTS**_
 
 5. Student answers sheets
 
-_**CLASS**_
+[_**CLASS**_](https://github.com/CATSInformatica/CatsSys/wiki/Class)
 
 1. Show classes
 
