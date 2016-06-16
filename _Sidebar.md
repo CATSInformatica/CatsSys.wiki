@@ -20,8 +20,8 @@
 * [[EXAM]]
 
 #### **Como instalar?**
-* [[Atualizando o ubuntu]]
-* [[Rodando o script]]
+* [[Atualização e script]]
+
 
 #### **Como desenvolver?**
  
