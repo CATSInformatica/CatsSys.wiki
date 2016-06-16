@@ -46,7 +46,7 @@ _**RESOURCE NAME**_
 
 2. Create a resource 
 
-_**PRIVILEGE**_
+[_**PRIVILEGE**_](https://github.com/CATSInformatica/CatsSys/wiki/Privilege)
 
 1. Show privileges:
 
