@@ -52,7 +52,7 @@ _**RESOURCE NAME**_
 
 2. Create a privilege:
 
-**_RECRUITMENT_**
+[**_RECRUITMENT_**](https://github.com/CATSInformatica/CatsSys/wiki/Recruitment)
 
 1. Show recruitments
 
