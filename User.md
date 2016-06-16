@@ -1,6 +1,6 @@
 ###  Show users
- > Mostra todos os usuários criados.
+ > Cliando em _*show users*_ todos os usuários criados serão mostrados.
 
 
 ### Create a user
- > Cria novos usuários.
+ > A opção _*create a user*_ permite a criação de novos usuários.
