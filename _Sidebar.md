@@ -6,7 +6,7 @@
 #### **Como usar?**
 * [[USER]]
 * [[ROLE]]
-* [[RESOURCE NAME]]
+* [[RESOURCE]]
 * [[PRIVILEGE]]
 * [[RECRUITMENT]]
 * [[INSCRIÇÕES]]
