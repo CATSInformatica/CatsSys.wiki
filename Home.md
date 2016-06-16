@@ -152,7 +152,7 @@ _**SUBJECT**_
 
 5. Office manager
 
-_**EXAM**_
+[_**EXAM**_](https://github.com/CATSInformatica/CatsSys/wiki/Exam)
 
 1. Create Exam
 
