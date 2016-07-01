@@ -14,3 +14,5 @@
 
 ### 2.Create a user
  > A opção _*create a user*_ permite a criação de novos usuários.
+
+![](https://www.dropbox.com/s/4xr1k9ac0dq88zf/ShowUser.png?dl=0)
