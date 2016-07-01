@@ -1,5 +1,5 @@
 ### Show resource
-> Mostra ...
+> Mostra os recursos ja criados.
 
 ### Create a resource
-> Cria ...
+> Cria novos recursos.
