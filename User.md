@@ -1,14 +1,15 @@
 ###  1. Show users
  > Cliando em _*show users*_ todos os usuários criados serão mostrados.
-![x](https://100grana.files.wordpress.com/2013/01/classical-wallpaper-darth-vader-star-wars-25852934-1920-1080.jpg)
 
-##### O que significa?
+##### O que é?
 ######	Registration Date
-	- Mostra a data em que os usuários foram criados.
-######  Username
-	
-######  Active
+ - Mostra a data em que os usuários foram criados.
 
+######  Username
+ - Exibe todos os nomes de usuários criados.
+
+######  Active
+ - Informa quais usuários estão ativos e quais estão inativos.
 
 
 ### 2.Create a user
