@@ -1,5 +1,5 @@
 ###  1. Show users
- > Cliando em _*show users*_ todos os usuários criados serão mostrados.
+ > Clicando em _*show users*_ todos os usuários criados serão mostrados.
 
 ##### O que é?
 ######	Registration Date
