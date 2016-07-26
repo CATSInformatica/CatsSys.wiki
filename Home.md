@@ -1,5 +1,3 @@
-![cats](https://github.com/KarenPompeu/CatsSys/blob/master/logo_cats.jpg)
-
 # Introdução
 
 A grande maioria dos alunos concluintes do ensino médio na rede pública possui enorme dificuldade em ingressar em faculdades e universidades, em especial, universidades públicas. A maioria destes alunos nem mesmo considera factível o ingresso em cursos superiores. Parte dessa situação é causada pelo fato de que apenas com o ensino público a grande maioria dos alunos não consegue concorrer com alunos do ensino particular.
