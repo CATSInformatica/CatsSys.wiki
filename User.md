@@ -15,3 +15,9 @@
 ### 2.Create a user
  > A opção _*create a user*_ permite a criação de novos usuários.
 
+##### Para criar um novo usuário:
+- Digite o nome de usuário.
+- Digite uma senha com mais de 6 caracteres.
+- Confirme a senha.
+- Salvar.
+
