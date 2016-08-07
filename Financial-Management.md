@@ -14,7 +14,7 @@ Para abrir o mês:
 
 
 ### Show month balances 
-> Mostra os meses de balanço.
+> Mostra os meses de balanço com as despesas e receitas reais.
 
 ### Add exp. and rev. 
 > Cadastra fluxos de caixa.
