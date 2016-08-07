@@ -1,6 +1,10 @@
 ###  1. Show users
  > Clicando em _*show users*_ todos os usuários criados serão mostrados.
 
+##### Ao clicar no usuário é possivel:
+- Editar usuário.
+- Remover usuário.
+
 ##### O que é?
 ######	Registration Date
  - Mostra a data em que os usuários foram criados.
@@ -12,7 +16,8 @@
  - Informa quais usuários estão ativos e quais estão inativos.
 
 
-### 2.Create a user
+
+### 2. Create a user
  > A opção _*create a user*_ permite a criação de novos usuários.
 
 ##### Para criar um novo usuário:
