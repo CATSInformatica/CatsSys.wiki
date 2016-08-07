@@ -2,16 +2,31 @@
 > Exibe gráficos de RECEITAS E DESPESAS ESPECÍFICAS ou do ULTIMO ANO.
 
 ### Open month balance 
-> Abre o mês de balanço
+> Abre o mês de balanço.
+
+Para abrir o mês:
+- Data - dd/mm/aaaa
+- Valor da receita prevista.
+- Valor da despesa prevista.
 
 ###  Close month balance 
-> Fecha o mês de balanço 
+> Fecha o mês de balanço. 
+
 
 ### Show month balances 
-> Mostra os meses de balanço
+> Mostra os meses de balanço.
 
 ### Add exp. and rev. 
-> Cadastra fluxos de caixa
+> Cadastra fluxos de caixa.
+
+Para adicionar as despesas/receitas:
+- Selecionar o tipo de fluxo.
+- Data da compra.
+- Valor.
+- Descrição e observação (Obrigatórios)
+- Departamento.
+- Mês correspondente.
+
 
 ### Show exp. and rev. 
 > Mostra todas as despesas ou receitas criadas.
@@ -23,4 +38,4 @@
 >
 
 ### Monthly payment 
-> Exibe a relação dos com o pagamento das mensalidades
+> Exibe a relação dos aluos com o pagamento das mensalidades
