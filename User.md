@@ -1,5 +1,4 @@
 ###  1. Show users
-![img](https://drive.google.com/open?id=0B_dRmQq9PIojdENuRXY0c1hHa28)
  > Clicando em _*show users*_ todos os usuários criados serão mostrados.
 
 ##### Ao clicar no usuário é possivel:
