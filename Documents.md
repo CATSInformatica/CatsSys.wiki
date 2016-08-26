@@ -1,14 +1,38 @@
+# Documents
+
+Esta seção do sistema possui funcionalidades que facilitam a criação e edição de documentos que, geralmente, consomem muito esforço e tempo. O objetivo da geração de documentos por meio do sistema é reduzir erros, simplificar e agilizar o trabalho da pessoa responsável.
+
+Os documentos que podem ser gerados, até o momento, são:
+
+1. Carteirinhas de alunos
+2. Cartões de respostas para provas
+
+## 1. Carteirinhas de alunos
 ### Show background configs 
 > Exibe as configurações dos backgrounds que podem ser usados na geração das carteirinhas para os estudantes.
 
-###  Create a background config 
+###  Create a background config
 > Cria novos backgrounds.
 
 ### Generate Student Card Id's 
 > Gera as carteirinhas de estudantes. 
 
 ### Generate Students Board 
->
+> Não funcional =(
 
-### Student answers sheets 
-> Gera cartoẽs de respostas dos simulados.
+## 2. Cartões de respostas
+
+O item **Student answers sheets** permite gerar cartões de respostas para utilização em provas (o sistema também possui uma ferramenta para geração de provas). A geração dos cartões de resposta é feita seguindo os passos:
+
+1. Escolha da **turma** que utilizará os cartões de respostas
+2. Definição do **subtítulo** (pode ser deixado vazio). Os cartões possuem um título (definido permanentemente como **Cartão de Respostas**) e um subtítulo que pode ser definido pelo usuário. Por exemplo, em um cartão de respostas para um simulado poderia ser utilizado como título e subtítulo: título: **CARTÃO DE RESPOSTAS**; subtítulo: **1º SIMULADO GERAL**.
+3. Os cartões de resposta possuem opção de utilização ou não de **seletores de idioma** (inglês e espanhol), seguindo um modelo muito simular ao do ENEM. Com esses seletores é possível diferenciar se as respostas de um aluno são referentes à questões de espanhol ou de inglês.
+4. Escolha da **quantidade de perguntas**.
+5. Definição do **número de início** das perguntas.
+
+Após definir as opções acima basta clicar em **processar** para ver uma pré-visualização e caso esteja tudo certo, clicar em **imprimir**. É importante destacar que existem duas formas de gerar cartões de resposta: na primeira, é possível gerar cartões modelo onde todos os campos são deixados em aberto para preenchimento e; na segunda forma é possível gerar cartões de resposta com os nomes e números de matrícula dos alunos da turma selecionada já preenchidos.
+
+Outro ponto que é importante destacar é que todos os cartões são baixados compactados em formato *zip*. Dentro deste arquivo zip todos os cartões estão salvos no formato *svg* o que garante excelente qualidade na hora de imprimir. Se você não tem muita experiência com arquivos *svg*, ná página de geração de cartões de resposta existem instruções de como converter todos os *svg's* produzidos para um arquivo no formato *pdf*.
+
+
+
