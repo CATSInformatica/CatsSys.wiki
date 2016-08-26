@@ -38,4 +38,4 @@ Para adicionar as despesas/receitas:
 >
 
 ### Monthly payment 
-> Exibe a relação dos aluos com o pagamento das mensalidades
+> Exibe a relação dos alunos com o pagamento das mensalidades
