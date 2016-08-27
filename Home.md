@@ -22,6 +22,9 @@ Com um amplo acesso a informações é possível ter uma melhor gerência e orga
 O CatsSys é um sistema capaz de satisfazer as diversas áreas de funcionamento do projeto, disponibilizando as informações de forma organizada e integrada. Através dele é possível cadastrar e acessar um banco de questões que serão utilizadas na geração de simulados. O sistema também possibilita a criação de carteirinhas para os estudantes, o acesso as informações e funções exercidas pelos voluntários, pesquisas de livros no acervo disponível da biblioteca, geração de lista de presença, analise de frequência, informa dados e gera gráficos sobre a parte financeira do projeto, possibilita a criação de turmas e da acesso a elas e permite a criação de cargos/departamentos onde se atraibui funções aos cargos e os cargos à pessoas. 
 
 # Como usar?
+
+> Observação: Para tornar a explicação mais fluida e menos poluida, evitaremos, sempre que possível, a utilização de "screenshots". No entanto, para que haja um bom entendimento do funcionamento de cada parte do sistema, é aconselhável que o leitor instale o sistema em um ambiente local, utilize sua versão produção (caso já esteja utilizando), e acompanhe a documentação enquanto manipula as funções que estão sendo descritas.
+
 [_**USER**_ ](https://github.com/CATSInformatica/CatsSys/wiki/User)
 
 1. Show user 
