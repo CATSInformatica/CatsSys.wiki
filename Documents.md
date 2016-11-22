@@ -22,7 +22,7 @@ Os documentos que podem ser gerados, até o momento, são:
 
 ## 2. Cartões de respostas
 
-O item **Student answers sheets** permite gerar cartões de respostas para utilização em provas (o sistema também possui uma ferramenta para geração de provas). A geração dos cartões de resposta é feita seguindo os passos:
+O item **Student answers sheets** permite gerar cartões de respostas para utilização em [provas](https://github.com/CATSInformatica/CatsSys/wiki/Exam) (o sistema também possui uma ferramenta para geração de provas). A geração dos cartões de resposta é feita seguindo os passos:
 
 1. Escolha da **turma** que utilizará os cartões de respostas
 2. Definição do **subtítulo** (pode ser deixado vazio). Os cartões possuem um título (definido permanentemente como **Cartão de Respostas**) e um subtítulo que pode ser definido pelo usuário. Por exemplo, em um cartão de respostas para um simulado poderia ser utilizado como título e subtítulo: título: **CARTÃO DE RESPOSTAS**; subtítulo: **1º SIMULADO GERAL**.
