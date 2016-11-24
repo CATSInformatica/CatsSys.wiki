@@ -22,7 +22,7 @@ Os documentos que podem ser gerados, até o momento, são:
 
 ## 2. Cartões de respostas
 
-O item **Student answers sheets** permite gerar cartões de respostas para utilização em provas (o sistema também possui uma ferramenta para geração de [provas](https://github.com/CATSInformatica/CatsSys/wiki/Exam)). A geração dos cartões de resposta é feita seguindo os passos:
+O item **Student answers sheets** permite gerar cartões de respostas para utilização em provas (o sistema também possui uma ferramenta para [geração de provas](https://github.com/CATSInformatica/CatsSys/wiki/Exam)). A geração dos cartões de resposta é feita seguindo os passos:
 
 1. Escolha da **turma** que utilizará os cartões de respostas
 2. Definição do **subtítulo** (pode ser deixado vazio). Os cartões possuem um título (definido permanentemente como **Cartão de Respostas**) e um subtítulo que pode ser definido pelo usuário. Por exemplo, em um cartão de respostas para um simulado poderia ser utilizado como título e subtítulo: título: **CARTÃO DE RESPOSTAS**; subtítulo: **1º SIMULADO GERAL**.
@@ -30,9 +30,25 @@ O item **Student answers sheets** permite gerar cartões de respostas para utili
 4. Escolha da **quantidade de perguntas**.
 5. Definição do **número de início** das perguntas.
 
-Após definir as opções acima basta clicar em **processar** para ver uma pré-visualização e caso esteja tudo certo, clicar em **imprimir**. É importante destacar que existem duas formas de gerar cartões de resposta: na primeira, é possível gerar cartões modelo onde todos os campos são deixados em aberto para preenchimento e; na segunda forma é possível gerar cartões de resposta com os nomes e números de matrícula dos alunos da turma selecionada já preenchidos.
+Após definir as opções acima basta clicar em **processar** para ver uma pré-visualização e caso esteja tudo certo, clicar em **imprimir**. Esse processamento é pesado e pode demorar alguns minutos. 
+É importante destacar que existem duas formas de gerar cartões de resposta: na primeira, é possível gerar cartões modelo onde todos os campos são deixados em aberto para preenchimento e; na segunda forma é possível gerar cartões de resposta com os nomes e números de matrícula dos alunos da turma selecionada já preenchidos.
 
 Outro ponto que é importante destacar é que todos os cartões são baixados compactados em formato *zip*. Dentro deste arquivo zip todos os cartões estão salvos no formato *svg* o que garante excelente qualidade na hora de imprimir. Se você não tem muita experiência com arquivos *svg*, ná página de geração de cartões de resposta existem instruções de como converter todos os *svg's* produzidos para um arquivo no formato *pdf*.
+
+**Verificação dos cartões de respostas**
+ 
+Certifique-se de que os cartões atendem aos seguintes requisitos:
+    
+- Possuir marcações perfeitas nos quatro cantos da página.
+- A opção de idiomas deve estar presente nos cartões de resposta destinados a dias de prova
+com idiomas.
+- A opção de idiomas deve estar ausente nos cartões de resposta destinados a dias de prova
+sem idiomas.
+- Sugerimos que seja escolhido um subtítulo que corresponda ao simulado a que o cartão de respostas é destinado.
+- A quantidade de cartões de respostas deverá ser suficiente.
+- A quantidade de questões do cartão de respostas deve ser igual à quantidade de perguntas da prova
+- Não é permitido utilizar cartões de respostas em desacordo com o modelo gerado pelo sistema (ver geração de cartões de resposta).
+
 
 
 
