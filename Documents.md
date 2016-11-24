@@ -22,6 +22,8 @@ Os documentos que podem ser gerados, até o momento, são:
 
 ## 2. Cartões de respostas
 
+**Geração de cartões de resposta**
+
 O item **Student answers sheets** permite gerar cartões de respostas para utilização em provas (o sistema também possui uma ferramenta para [geração de provas](https://github.com/CATSInformatica/CatsSys/wiki/Exam)). A geração dos cartões de resposta é feita seguindo os passos:
 
 1. Escolha da **turma** que utilizará os cartões de respostas
@@ -48,6 +50,13 @@ sem idiomas.
 - A quantidade de cartões de respostas deverá ser suficiente.
 - A quantidade de questões do cartão de respostas deve ser igual à quantidade de perguntas da prova
 - Não é permitido utilizar cartões de respostas em desacordo com o modelo gerado pelo sistema (ver geração de cartões de resposta).
+
+**Verificação do preenchimento dos cartões de resposta**
+
+- Não pode haver rasura nas marcações.
+- Caso o cartão de respostas possua opção de idioma esta deve estar preenchida com a opção escolhida pelo aluno.
+- O aluno deve ter assinado no espaço reservado para sua assinatura.
+- O voluntário deve ter assinado no espaço reservado para sua assinatura.
 
 
 
