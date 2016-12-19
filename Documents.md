@@ -65,7 +65,8 @@ sem idiomas.
 Os cartões devem ser escaneados com as configurações:
 
 - Documento para arquivo
-- Tamanho Folha a4 (retrato)
+- Tamanho: Folha A4
+- Orientação: Retrato
 - Saída: Preto e branco
 - Resolução: 300dpi
 - Tipo de item: Documento
