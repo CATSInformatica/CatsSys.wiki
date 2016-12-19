@@ -14,6 +14,8 @@ Os documentos que podem ser gerados, até o momento, são:
 ###  Create a background config
 > Cria novos backgrounds.
 
+
+
 ### Generate Student Card Id's 
 > Gera as carteirinhas de estudantes. 
 
@@ -57,6 +59,21 @@ sem idiomas.
 - Caso o cartão de respostas possua opção de idioma esta deve estar preenchida com a opção escolhida pelo aluno.
 - O aluno deve ter assinado no espaço reservado para sua assinatura.
 - O voluntário deve ter assinado no espaço reservado para sua assinatura.
+
+**Escanear os gabaritos**
+
+Os cartões devem ser escaneados com as configurações:
+
+- Documento para arquivo
+- Tamanho Folha a4 (retrato)
+- Saída: Preto e branco
+- Resolução: 300dpi
+- Tipo de item: Documento
+- Tipo de arquivo: pdf
+
+**Conversão para imagens**
+
+Após salvar o arquivo pdf com os cartões escaneados é necessário separar cada página em uma imagem que será processada pelo [Formscanner](http://www.formscanner.org/).
 
 
 
