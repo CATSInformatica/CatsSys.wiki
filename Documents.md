@@ -60,7 +60,7 @@ sem idiomas.
 - O aluno deve ter assinado no espaço reservado para sua assinatura.
 - O voluntário deve ter assinado no espaço reservado para sua assinatura.
 
-**Escanear os gabaritos**
+**Escanear os cartões de resposta**
 
 Os cartões devem ser escaneados com as configurações:
 
@@ -68,7 +68,7 @@ Os cartões devem ser escaneados com as configurações:
 - Tamanho: Folha A4
 - Orientação: Retrato
 - Saída: Preto e branco
-- Resolução: 300dpi
+- Resolução: 300 dpi
 - Tipo de item: Documento
 - Tipo de arquivo: pdf
 
