@@ -1,20 +1,7 @@
-###  1. Show users
- > Clicando em _*show users*_ todos os usuários criados serão mostrados.
+### 1.User
+A opção **User** permite ter uma visão geral dos usuários criados pelo sistema, sendo possível edita-los ou remove-los.
 
-##### Ao clicar no usuário é possivel:
-- Editar usuário.
-- Remover usuário.
-
-##### O que é?
-######	Registration Date
- - Mostra a data em que os usuários foram criados.
-
-######  Username
- - Exibe todos os nomes de usuários criados.
-
-######  Active
- - Informa quais usuários estão ativos e quais estão inativos.
-
+Em **Show users** todos os detalhes dos usuários serão mostrados, como, **Registration Date** mostra a data de criação do usuário, **Username** exibe o nome do usuário e **Active** que indica quais usuários estão ativos ou não. Para editar ou remover algum usuário basta seleciona-lo e escolher a opção desejada.
 
 
 ### 2. Create a user
