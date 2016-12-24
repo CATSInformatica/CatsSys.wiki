@@ -8,18 +8,14 @@ Os documentos que podem ser gerados, até o momento, são:
 2. Cartões de respostas para provas
 
 ## 1. Carteirinhas de alunos
-### Show background configs 
-> Exibe as configurações dos backgrounds que podem ser usados na geração das carteirinhas para os estudantes.
+O item **Show background configs** exibe as configurações dos backgrounds que podem ser usados na geração das carteirinhas para os estudantes. 
 
-###  Create a background config
-> Cria novos backgrounds.
+A opção **Create a background config** possibilita a criação de novos backgrounds.
+
+Acessando o **Generate Student Card Id's** o usuário consegue gerar as carteirinhas para os estudantes.
 
 
-
-### Generate Student Card Id's 
-> Gera as carteirinhas de estudantes. 
-
-### Generate Students Board 
+**Generate Students Board** 
 > Não funcional =(
 
 ## 2. Cartões de respostas
