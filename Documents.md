@@ -76,6 +76,20 @@ Os cartões devem ser escaneados com as configurações:
 
 Após salvar o arquivo pdf com os cartões escaneados é necessário separar cada página em uma imagem que será processada pelo [Formscanner](http://www.formscanner.org/).
 
+**Geração do template de correção**
+
+**Processamento das imagens dos cartões de resposta**
+
+**Ajustes na planilha de respostas dos alunos**
+
+**Ajustes na planilha do gabarito**
+
+**Upload para o sistema**
+
+
+
+
+
 
 
 
