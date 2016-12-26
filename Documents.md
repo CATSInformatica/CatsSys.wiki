@@ -73,6 +73,7 @@ Os cartões devem ser escaneados com as configurações:
 Após salvar o arquivo pdf com os cartões escaneados é necessário separar cada página em uma imagem que será processada pelo [Formscanner](http://www.formscanner.org/).
 
 **Geração do template de correção**
+Para criar um template, basta abrir o **Formscanner** e acessar o item **Modelo** > **Criar modelo de imagem*. Busque a imagem de um dos cartões resposta escaneados. 
 
 **Processamento das imagens dos cartões de resposta**
 
