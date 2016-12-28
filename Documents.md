@@ -76,7 +76,7 @@ Após salvar o arquivo pdf com os cartões escaneados é necessário separar cad
 
 Para criar um template, basta abrir o **Formscanner** e acessar o item **Modelo** > **Criar modelo de imagem**, em seguida busque a imagem de um dos cartões resposta escaneados. 
 
-Obs: O Formscanner não aparece junto aos outros programas instalados, para acessa-lo, abra o terminal _ctrl + alt + t_ e digite: **formscanner**.
+Obs: O Formscanner não aparece junto aos outros programas instalados, para acessa-lo, abra o terminal _ctrl + -alt + t_ e digite: **formscanner**.
 
 Clicando em **Adicionar campos**, selecione a opção **Perguntas por linhas**. Em propriedades do campo, os nomes do **Grupo de perguntas** podem ser referentes as áreas do dia da prova, por exemplo: Linguagens, códigos e suas Tecnologias. 
 Marque a opção de **Múltipla escolha**.
@@ -88,7 +88,20 @@ Obs: Tamanho 7 do marcador é um tamanho bem aceitável.
 Após ter ajustado o marcador, clique na ultima resposta da ultima pergunta do grupo. Isso ira selecionar todas as outras alternativas. Verifique se a seleção foi feita corretamente e clique em confirmar.
 
 Feito isso, repita o processo para os outros grupos.
-Grupo dia 1:
+
+Para exemplificar melhor a separação dos nomes no **Grupos de perguntas**:
+Dia 1:
+- Ciências humanas e suas tecnologias
+- Ciências da natureza e suas tecnologias
+- Matricula
+
+Dia 2:
+- Linguagens, códigos e suas tecnologias
+- Matemática e suas tecnologias
+- Matricula
+
+Em ambos os dias, o grupo de **MATRICULA** deve existir. A criação desse grupo é um pouco diferente dos demais. Em **Tipo de campo** selecione **Pergunta por coluna**. Nomeie o grupo, selecione a opção de **Ignorar múltiplas respostas**, no campo de **Número de perguntas** escolha 5 e em **Número de respostas** 10. Agora, selecione a primeira e a ultima questão, como feito anteriormente. (Primeira alternativa da primeira questão e a ultima alternativa da ultima questão).
+
 
 
 
