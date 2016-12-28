@@ -78,7 +78,25 @@ Para criar um template, basta abrir o **Formscanner** e acessar o item **Modelo*
 
 Obs: O Formscanner não aparece junto aos outros programas instalados, para acessa-lo, abra o terminal _ctrl + alt + t_ e digite: **formscanner**.
 
-Clicando em **adicionar campos**, selecione a opção **Perguntas por linhas**. Em propriedades do campo, os nomes do **grupo de perguntas** podem ser as áreas referentes ao dia da prova, por exemplo: Linguagens, códigos e suas Tecnologias.
+Clicando em **Adicionar campos**, selecione a opção **Perguntas por linhas**. Em propriedades do campo, os nomes do **Grupo de perguntas** podem ser referentes as áreas do dia da prova, por exemplo: Linguagens, códigos e suas Tecnologias. 
+Marque a opção de **Múltipla escolha**.
+Em **Número de perguntas** digite: 45 e em **Número de respostas** digite: 5.
+Após confirmar, o cartão resposta selecionado será exibido com uma marcação verde em seu contorno. Verifique se ela está no centro de cada um dos marcadores nos cantos das páginas.
+
+Com o botão direito do mouse, clique na primeira resposta da primeira pergunta. Um marcador vermelho ira aparecer. Caso esteja muito grande é possível reduzi-lo em _configurações > opções_.
+Obs: Tamanho 7 do marcador é um tamanho bem aceitável.
+Após ter ajustado o marcador, clique na ultima resposta da ultima pergunta do grupo. Isso ira selecionar todas as outras alternativas. Verifique se a seleção foi feita corretamente e clique em confirmar.
+
+Feito isso, repita o processo para os outros grupos.
+Grupo dia 1:
+
+
+
+
+
+
+
+
 
 
 
