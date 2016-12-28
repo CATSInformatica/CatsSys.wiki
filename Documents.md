@@ -73,9 +73,14 @@ Os cartões devem ser escaneados com as configurações:
 Após salvar o arquivo pdf com os cartões escaneados é necessário separar cada página em uma imagem que será processada pelo [Formscanner](http://www.formscanner.org/).
 
 **Geração do template de correção**
-Para criar um template, basta abrir o **Formscanner** e acessar o item **Modelo** > **Criar modelo de imagem*. Busque a imagem de um dos cartões resposta escaneados. 
 
-Obs: O Formscanner não aparece junto aos outros programas instalados, para acessa-lo, abra o terminal _(ctrl + alt + t)_e digite: **formscanner**.
+Para criar um template, basta abrir o **Formscanner** e acessar o item **Modelo** > **Criar modelo de imagem**, em seguida busque a imagem de um dos cartões resposta escaneados. 
+
+Obs: O Formscanner não aparece junto aos outros programas instalados, para acessa-lo, abra o terminal _ctrl + alt + t_ e digite: **formscanner**.
+
+Clicando em **adicionar campos**, selecione a opção **Perguntas por linhas**. Em propriedades do campo, os nomes do **grupo de perguntas** podem ser as áreas referentes ao dia da prova, por exemplo: Linguagens, códigos e suas Tecnologias.
+
+
 
 **Processamento das imagens dos cartões de resposta**
 
