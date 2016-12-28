@@ -100,7 +100,7 @@ Dia 2:
 - Matemática e suas tecnologias
 - Matricula
 
-Em ambos os dias, o grupo de **MATRICULA** deve existir. A criação desse grupo é um pouco diferente dos demais. Em **Tipo de campo** selecione **Pergunta por coluna**. Nomeie o grupo, selecione a opção de **Ignorar múltiplas respostas**, no campo de **Número de perguntas** escolha 5 e em **Número de respostas** 10. Agora, selecione a primeira e a ultima questão, como feito anteriormente. (Primeira alternativa da primeira questão e a ultima alternativa da ultima questão).
+Em ambos os dias, o grupo de **MATRICULA** deve existir. A criação desse grupo é um pouco diferente dos demais. Em **Tipo de campo** selecione **Pergunta por coluna**. Nomeie o grupo, selecione a opção de **Ignorar múltiplas respostas**, no campo de **Número de perguntas** escolha 5 e em **Número de respostas** 10. Agora, selecione a primeira e a ultima questão, como feito anteriormente. (Primeira alternativa da primeira questão e a ultima alternativa da ultima questão). Antes de confirmar, altere o título das alternativas de letras para números. (Iniciando no zero).
 
 
 
