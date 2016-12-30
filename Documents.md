@@ -102,24 +102,42 @@ Dia 2:
 
 Em ambos os dias, o grupo de **MATRICULA** deve existir. A criação desse grupo é um pouco diferente dos demais. Em **Tipo de campo** selecione **Pergunta por coluna**. Nomeie o grupo, selecione a opção de **Ignorar múltiplas respostas**, no campo de **Número de perguntas** escolha 5 e em **Número de respostas** 10. Agora, selecione a primeira e a ultima questão, como feito anteriormente. (Primeira alternativa da primeira questão e a ultima alternativa da ultima questão). Antes de confirmar, altere o título das alternativas de letras para números. (Iniciando no zero).
 
-
-
-
-
-
-
-
-
-
-
-
 **Processamento das imagens dos cartões de resposta**
+
+Para abrir o modelo correspondente ao dia dos cartões reposta vá em Modelo > Carregar modelo salvo e selecione o modelo. Em seguida é necessário abrir as imagens com as respostas do alunos, para isso vá em Arquivo  > Abrir imagens e selecione as imagens dos cartões respostas dos alunos. 
+Para dar inicio ao processamento, basta clicar no botão de play. Ao termino do processamento, salve a planilha gerada, pois sera utilizada pelo sistema.
 
 **Ajustes na planilha de respostas dos alunos**
 
+Abra a planilha com o LibreOffice Calc.
+- Como delimitador escolha o **ponto e vírgula (;)**.
+- Mova as colunas de **matriculas** para as **Colunas B, C, D, E, F**. Pois a primeira Coluna será utilizada em outro momento.
+- Salve o arquivo como **cvs** e feche.
+
 **Ajustes na planilha do gabarito**
 
+Antes de iniciar, faça uma **cópia** do arquivo da planilha com as respostas dos alunos. Em seguida abra o arquivo copiado, **remova** as colunas de matriculas e deixe apenas uma linha após a linha **Nome do arquivo**. Nessa linha renomeie para Gabarito e em cada pergunta coloque a resposta correta. 
+
+Em caso de pergunta anulada, coloque **x** ou **X**.
+
+Após terminar de preencher, salve e feche o arquivo.
+
+Essa operação terá que ser feita para cada gabarito, ou seja, para o primeiro dia, segundo dia com inglês e o segundo dia com espanhol.
+
+
 **Upload para o sistema**
+
+Acessando o sistema do CATS, acesse o item _Exam > Exam result preview_. Selecione a planilha de respostas dos alunos e o gabarito correspondente.
+
+Para ter o resultado dos dias, será necessário repetir esse processamento três vezes. Ao final, será possivel criar um ranking completo do simulado.
+
+
+
+
+
+
+
+
 
 
 
