@@ -8,7 +8,7 @@ Os documentos que podem ser gerados, até o momento, são:
 2. Cartões de respostas para provas
 
 ## 1. Carteirinhas de alunos
-As carteirinhas de alunos possuem como pré-requisitos:
+A carteirinha de alunos possui como pré-requisitos:
 * Turma com alunos ([Ver Manipulação de Turmas](https://github.com/CATSInformatica/CatsSys/wiki/Class))
 * RG e foto do aluno ([Ver Inscrições](https://github.com/CATSInformatica/CatsSys/wiki/INSCRI%C3%87%C3%95ES))
 * Criação da configuração da carteirinha e geração (ler itens abaixo).
