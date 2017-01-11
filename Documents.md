@@ -14,7 +14,15 @@ A carteirinha de alunos possui como pré-requisitos:
 * Criação da configuração da carteirinha e geração (ler itens abaixo).
 
 **Show background configs**
+Exibe as configurações de carteirinhas criadas. As configurações são compostas por:
+
+* Frase motivacional - Frase colocada no verso da carteirinha
+* Autor - Autor da frase
+* Imagem - Desenho da carteirinha
+
 **Create a background config**
+Permite criar uma nova configuração de carteirinha. Neste item é exibido um formulário para cadastro de nova configuração.
+
 **Generate Student Card IDs**
 
 
