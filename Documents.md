@@ -8,15 +8,18 @@ Os documentos que podem ser gerados, até o momento, são:
 2. Cartões de respostas para provas
 
 ## 1. Carteirinhas de alunos
-O item **Show background configs** exibe as configurações dos backgrounds que podem ser usados na geração das carteirinhas para os estudantes. 
+As carteirinhas de alunos possuem como pré-requisitos:
+* Turma com alunos ([Ver Manipulação de Turmas](https://github.com/CATSInformatica/CatsSys/wiki/Class))
+* RG e foto do aluno ([Ver Inscrições](https://github.com/CATSInformatica/CatsSys/wiki/INSCRI%C3%87%C3%95ES))
+* Criação da configuração da carteirinha e geração (ler itens abaixo).
 
-A opção **Create a background config** possibilita a criação de novos backgrounds.
-
-Acessando o **Generate Student Card Id's** o usuário consegue gerar as carteirinhas para os estudantes.
+**Show background configs**
+**Create a background config**
+**Generate Student Card IDs**
 
 
 **Generate Students Board** 
-> Não funcional =(
+> Ainda não funcional =(
 
 ## 2. Cartões de respostas
 
