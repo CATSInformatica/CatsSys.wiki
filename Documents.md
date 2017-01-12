@@ -24,7 +24,7 @@ Exibe as configurações de carteirinhas criadas. As configurações são compos
 Permite criar uma nova configuração de carteirinha. Neste item é exibido um formulário para cadastro de nova configuração.
 
 **Generate Student Card IDs**
-
+Gera um pdf com as carteirinhas de todos os alunos da turma selecionada.
 
 **Generate Students Board** 
 > Ainda não funcional =(
