@@ -1,7 +1,7 @@
-### Show privilégio
+### Show privileges
 > Mostra os privilégio já existentes.
 
-### Create a privilégio
+### Create a privilege
 > Cria novos privilégio.
 
 Para criar um privilégio:
