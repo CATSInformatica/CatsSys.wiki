@@ -5,7 +5,7 @@
 > Cria novas advertências.
 
 ### Given warnings 
->
+> Exibe as advertências que foram atribuídas a cada aluno.
 
 ###  Give a warning 
 > Possibilita atribuição de advertência aos alunos.
