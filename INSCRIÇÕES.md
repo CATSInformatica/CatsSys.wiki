@@ -29,3 +29,7 @@ Exibe os formulários para os processos seletivos de alunos e voluntários.
 Nesta tela, os valores ideais de cada critério de seleção de candidatos são expostos em uma tabela para demonstrar como a nota é composta.
 
 Em seguida, são listados os candidatos e suas respectivas notas e demais informações como número de inscrição, situação, e-mail, CPF e RG. Essa lista também pode ser ordenada de acordo com qualquer um desses itens.Além disso, também há o campo "Search" para pesquisar entre os resultados.
+
+
+**OBS:**
+No canto superior direito existe um menu de opções chamado _'ações'_ (um desenho de engrenagem), que reúne ações específicas que podem ser realizadas no tela ativa no momento.
