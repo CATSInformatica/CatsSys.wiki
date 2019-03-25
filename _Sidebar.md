@@ -22,7 +22,7 @@
 * [[EXAM]]
 
 #### **Como instalar?**
-* Instalação e atualização
+* [[Instalação e atualização]]
 
 
 #### **Como desenvolver?**
