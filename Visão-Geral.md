@@ -8,6 +8,8 @@ Como o projeto é feito tendo como framework de base o Zend Framework 3 a estrut
 
 ## Padrões e Recomendações
 
+É recomendado que antes de seguir os passos abaixo a pessoa já tenha conseguido executar com sucesso a instalação do projeto. Para isso consulte as instruções de [instalação e atualização](https://github.com/CATSInformatica/CatsSys/wiki/Instala%C3%A7%C3%A3o-e-atualiza%C3%A7%C3%A3o).
+
 Para escrita de código, recomenda-se o uso do [VSCode](https://code.visualstudio.com/) com as seguintes extensões instaladas:
 - GitLens (dentre outras coisas exibir os responsáveis pelas modificações nos arquivos)
 - Markdown All in One (autocomplete para markdown)
