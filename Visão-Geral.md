@@ -19,3 +19,14 @@ Para escrita de código, recomenda-se o uso do [VSCode](https://code.visualstudi
 
 Recomenda-se a leitura das PSR'S [1](https://www.php-fig.org/psr/psr-1/) e [12](https://www.php-fig.org/psr/psr-12/).
 
+## Como Contribuir
+
+Contribuições poderão ser feitas das seguintes formas:
+
+1. Reportando problemas ou solicitando novas funcionalidades via criação de [issues](https://github.com/CATSInformatica/CatsSys/issues).
+2. Categorizando issues via adição de labels para facilitar o direcionamento de esforços.
+3. Criar e gerenciar [projetos](https://github.com/CATSInformatica/CatsSys/projects) para administrar o progresso na realização das issues.
+4. Criar e gerenciar [Milestones](https://github.com/CATSInformatica/CatsSys/milestones).
+5. Auxiliar na construção da [Wiki](https://github.com/CATSInformatica/CatsSys/wiki).
+
+
