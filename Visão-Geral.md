@@ -1,8 +1,19 @@
-# Introdução
+## Introdução
 
 Este projeto é construído por meio de um esforço coletivo de voluntários, ex-voluntários do CATS e demais pessoas interessadas em contribuir. As linguagens utilizadas são: PHP, javascript, html e css.
 
-# Organização do Projeto
+## Organização do Projeto
 
 Como o projeto é feito tendo como framework de base o Zend Framework 3 a estrutura de pastas segue quase o mesmo [modelo](https://olegkrivtsov.github.io/using-zend-framework-3-book/html/en/Zend_Skeleton_Application/Typical_Directory_Structure.html). Existem algumas diferenças, em especial, em relação as pastas para assets de frontend (js e css).
+
+## Padrões e Recomendações
+
+Para escrita de código, recomenda-se o uso do [VSCode](https://code.visualstudio.com/) com as seguintes extensões instaladas:
+- GitLens (dentre outras coisas exibir os responsáveis pelas modificações nos arquivos)
+- Markdown All in One (autocomplete para markdown)
+- PHP DocBlocker (autocomplete de comentários de documentação para php)
+- PHP Intelephense (autocomplete e estilização de código php)
+- Prettier (estilização de código js, css e html)
+
+Recomenda-se a leitura das PSR'S [1](https://www.php-fig.org/psr/psr-1/) e [12](https://www.php-fig.org/psr/psr-12/).
 
